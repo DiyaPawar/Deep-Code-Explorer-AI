@@ -1,0 +1,11 @@
+deep-code-explorer/
+│
+├── app.py              # MAIN (everything here)
+├── ingest.py
+├── rag_pipeline.py
+├── graph_builder.py
+├── function_parser.py
+├── requirements.txt
+│
+├── uploaded_repo/
+└── vector_db/
